@@ -1,0 +1,7 @@
+# Ignore local Arduino build/editor files and credentials
+.vscode/
+.idea/
+*.elf
+*.bin
+*.hex
+arduino_secrets.h
